@@ -7,7 +7,7 @@ export default function EventDetails() {
       title: "Haldi & Mehendi",
       date: "Tuesday, June 23, 2026",
       time: "10:30 AM onwards",
-      notes: "Blessing the bride and groom with holy turmeric paste followed by an afternoon of beautiful henna art and celebratory music."
+      notes: "Blessing the groom with holy turmeric paste followed by an night of beautiful henna art and celebratory music."
     },
     {
       title: "Shubh Muhurtham",
@@ -87,7 +87,7 @@ export default function EventDetails() {
                   >
                     {event.title}
                   </h3>
-                  
+
                   {/* Dividers */}
                   <div
                     style={{
